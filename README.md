@@ -66,5 +66,3 @@ By combining **data cleaning, feature engineering, and clustering**, the project
 
 - Reward loyal champions
 
-Leading to better targeting, improved retention, and revenue growth.te=42)
-rfm_df['Cluster'] = kmeans.fit_predict(rfm_df[['Recency','Frequency','Monetary']])
